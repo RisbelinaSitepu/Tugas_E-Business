@@ -1,0 +1,43 @@
+{
+	"info": {
+		"_postman_id": "97fa8020-4527-46fd-aa90-9011aec7b4dc",
+		"name": "API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49721957",
+		"_collection_link": "https://risbelinasitepu-3709216.postman.co/workspace/Risbelina's-Workspace~a36f1eae-034f-4b98-817f-1a9452f193a0/collection/49721957-97fa8020-4527-46fd-aa90-9011aec7b4dc?action=share&source=collection_link&creator=49721957"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
